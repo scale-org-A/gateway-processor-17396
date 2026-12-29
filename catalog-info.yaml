@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gateway-processor-17396
+  namespace: MendPerformance
+  annotations:
+    github.com/project-slug: MendPerformance/gateway-processor-17396
+spec:
+  type: service
+  lifecycle: unknown
+  owner: mend.io
